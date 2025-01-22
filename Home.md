@@ -3,7 +3,7 @@
 ## 프로젝트 설명
 
 ## 아키텍쳐
-
+[draw.io 바로가기](https://app.diagrams.net/#G1knzETMHmsjC51pKkWK_P3NoaJw2T9Ses#%7B%22pageId%22%3A%22iGdOzP6hA4tjANsA_1vM%22%7D)
 ## ERD 설계
 
 ## API 명세서
