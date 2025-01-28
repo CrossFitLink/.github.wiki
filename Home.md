@@ -6,7 +6,7 @@
 [draw.io 바로가기](https://app.diagrams.net/#G1knzETMHmsjC51pKkWK_P3NoaJw2T9Ses#%7B%22pageId%22%3A%22iGdOzP6hA4tjANsA_1vM%22%7D)
 ## 요구사항 & 기능 명세서
 - [요구사항 excel 바로가기](https://docs.google.com/spreadsheets/d/1PxL98Gdhanht-xpHe4qffpGhlO7RCWA2adA1sVBaDz8/edit?gid=0#gid=0) 
-- [시퀀스 다이어그램](https://app.diagrams.net/#G1z1jdjDEkq_mv2fEuTW6MUZM-Ewrm72Oe#%7B%22pageId%22%3A%222YBvvXClWsGukQMizWep%22%7D)
+- [시퀀스 다이어그램](https://app.diagrams.net/#G1_TYkBUrR5runzXU1ll7eCrAvil2oJqmY#%7B%22pageId%22%3A%22n9yBNmP4cKAYTHK_3Rq6%22%7D)
 ## ERD 설계
 [erdcloud 바로가기](https://www.erdcloud.com/d/G4eJeHvifGPf4v6DW)
 ## API 명세서
